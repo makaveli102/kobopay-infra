@@ -1,2 +1,1 @@
-# KoboPay infrastructure
-Owner: payments team
+# This IS Demo
